@@ -1,0 +1,12 @@
+Database A Mon@09:00-10:30
+Database B Tue@09:00-10:30
+Networks A Tue@10:30-12:00
+Networks B Wed@09:00-10:30
+AI A Wed@10:30-12:00
+AI B Tue@13:00-14:30
+Lab A Thu@09:00-11:00
+Lab B Thu@10:30-12:30
+Writing A Thu@15:00-16:00
+Writing B Thu@13:00-14:00
+Writing C Wed@12:00-13:00
+Writing D Tue@09:30-10:30
